@@ -1,5 +1,5 @@
 # 💫 About Me:
-🔭 I’m currently working on React and React Native.<br>💬 Ask me about Javascript, TypeScript, Node, Express, Reactjs, and Firebase.
+🔭 I’m currently working on building and learning large-scale applications<br>💬 Ask me about full-stack development, system designs, and Coding with AI.
 
 
 ## 🌐 Socials:
@@ -14,14 +14,5 @@
 
 ## 🏆 GitHub Trophies
 ![](https://github-profile-trophy.vercel.app/?username=dsundarpaul&theme=radical&no-frame=false&no-bg=true&margin-w=4)
-
-### ✍️ Random Dev Quote
-![](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical)
-
-### 😂 Random Dev Meme
-<img src='https://randommeme-five.vercel.app/' style="height: 400px;"/>
-
----
-<img src="https://raw.githubusercontent.com/dsundarpaul/dsundarpaul/output/snake.svg" alt="Snake animation" />
 
 ###
