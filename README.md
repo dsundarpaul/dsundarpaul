@@ -1,6 +1,6 @@
+# 🔭 I’m currently working on building and learning large-scale applications.
 
-# 🔭 I’m currently working on building and learning large-scale applications<br>💬 Ask me about full-stack development, system designs, and Coding with AI.
-
+💬 Ask me about Software Engineer, system designs, AI Systems, and Coding with AI.
 
 ## 🌐 Socials:
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/sundar-paul-dakkumalla-6aa97b1a1) 
