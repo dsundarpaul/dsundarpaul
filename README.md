@@ -1,5 +1,5 @@
-# 💫 About Me:
-🔭 I’m currently working on building and learning large-scale applications<br>💬 Ask me about full-stack development, system designs, and Coding with AI.
+
+# 🔭 I’m currently working on building and learning large-scale applications<br>💬 Ask me about full-stack development, system designs, and Coding with AI.
 
 
 ## 🌐 Socials:
